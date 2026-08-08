@@ -39,7 +39,7 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "fs-extra": "^11.3.5",
-    "globals": "^17.6.0",
+    "globals": "^17.9.0",
     "octokit": "^5.0.5"
   },
   "devDependencies": {
